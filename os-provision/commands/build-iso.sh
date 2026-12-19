@@ -76,7 +76,7 @@ echo "Building $OUTPUT"
 xorriso \
   -as mkisofs \
   -r -J -joliet-long \
-  -V "Debian Netinst" \
+  -V "DEBTORCHY" \
   -b isolinux/isolinux.bin \
   -c isolinux/boot.cat \
   -no-emul-boot \

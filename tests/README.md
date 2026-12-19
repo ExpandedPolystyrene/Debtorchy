@@ -21,4 +21,9 @@ Layers:
 - `mount.bats` — no credentials written without a TTY; unreachable NAS is
   treated as unavailable.
 
-End-to-end VM testing is not yet automated; see `docs/build-iso.md`.
+## Manual end-to-end
+
+`bash tests/e2e/build-iso.sh` builds the real ISO and validates its BIOS/UEFI
+boot catalog, preseed, apt release metadata, and bundled provisioning scripts.
+It needs git-lfs objects, `xorriso`, and sudo. Full VM boot testing is not yet
+automated; see `docs/build-iso.md`.
