@@ -96,8 +96,8 @@ cd "$TMP_ISO"
 apt-ftparchive packages pool/main | awk 'BEGIN{RS=""; ORS="\n\n"} { if (match($0, /Filename: [^\n]*\.deb/)) print $0 }' > dists/trixie/main/binary-amd64/Packages
 gzip -k -9 -f dists/trixie/main/binary-amd64/Packages
 apt-ftparchive release \
-    -o APT::FTPArchive::Release::Origin=Debian \
-    -o APT::FTPArchive::Release::Label=Debian \
+    -o APT::FTPArchive::Release::Origin=Debtorchy-Local \
+    -o APT::FTPArchive::Release::Label=Debtorchy-Local \
     -o APT::FTPArchive::Release::Suite=stable \
     -o APT::FTPArchive::Release::Version=13.4 \
     -o APT::FTPArchive::Release::Codename=trixie \
@@ -105,8 +105,8 @@ apt-ftparchive release \
     -o APT::FTPArchive::Release::Architecture=amd64 \
     dists/trixie/main/binary-amd64 > dists/trixie/main/binary-amd64/Release
 apt-ftparchive release \
-    -o APT::FTPArchive::Release::Origin=Debian \
-    -o APT::FTPArchive::Release::Label=Debian \
+    -o APT::FTPArchive::Release::Origin=Debtorchy-Local \
+    -o APT::FTPArchive::Release::Label=Debtorchy-Local \
     -o APT::FTPArchive::Release::Suite=stable \
     -o APT::FTPArchive::Release::Version=13.4 \
     -o APT::FTPArchive::Release::Codename=trixie \
